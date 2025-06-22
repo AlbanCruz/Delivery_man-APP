@@ -567,13 +567,12 @@ class _OrderDetailsScreenState extends State<OrderDetailsScreen> with WidgetsBin
                     ),
 
                     partialPay! ? DottedBorder(
-                      color: Theme.of(context).primaryColor,
+                      options: RoundedRectDottedBorderOptions(color: Theme.of(context).primaryColor,
                       strokeWidth: 1,
                       strokeCap: StrokeCap.butt,
                       dashPattern: const [8, 5],
                       padding: const EdgeInsets.all(0),
-                      borderType: BorderType.RRect,
-                      radius: const Radius.circular(Dimensions.radiusDefault),
+                      radius: const Radius.circular(Dimensions.radiusDefault),),
                       child: Ink(
                         padding: const EdgeInsets.all(Dimensions.paddingSizeSmall),
                         color: !restConfModel ? Theme.of(context).primaryColor.withValues(alpha: 0.05) : Colors.transparent,
