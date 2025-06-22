@@ -63,7 +63,7 @@ class _HomeScreenState extends State<HomeScreen> {
     await Get.find<NotificationController>().getNotificationList();
   }
 
-  _checkSystemNotification() async {
+  Future<void> _checkSystemNotification() async {
     if(await Permission.notification.status.isDenied || await Permission.notification.status.isPermanentlyDenied) {
       await Get.find<AuthController>().setNotificationActive(false);
     }

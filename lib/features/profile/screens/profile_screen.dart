@@ -338,7 +338,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  _manageLanguageFunctionality() {
+  void _manageLanguageFunctionality() {
     Get.find<LocalizationController>().saveCacheLanguage(null);
     Get.find<LocalizationController>().searchSelectedLanguage();
 
