@@ -65,13 +65,13 @@ flutter:
     - assets/notification.mp3
 
   fonts:
-    - family: Roboto
+    - family: Lato
       fonts:
-        - asset: assets/font/Roboto-Regular.ttf
+        - asset: assets/font/Lato-Regular.ttf
           weight: 400
-        - asset: assets/font/Roboto-Medium.ttf
+        - asset: assets/font/Lato-Medium.ttf
           weight: 500
-        - asset: assets/font/Roboto-Bold.ttf
+        - asset: assets/font/Lato-Bold.ttf
           weight: 700
-        - asset: assets/font/Roboto-Black.ttf
+        - asset: assets/font/Lato-Black.ttf
           weight: 900
